@@ -11,7 +11,7 @@ This site contains selected projects, case studies, and technical write-ups base
 - Security Risk & Compliance
 
 Navigation to my projects
-- [KQL Quiries](https://github.com/bharath-785/KQL-Queries)
+- [KQL Queries](https://github.com/bharath-785/KQL-Queries)
 - [Vulnerability-Management-and-Remediation](https://github.com/bharath-785/Vulnerability-Management-and-Remediation)
 - [Cybersecurity-NewsCybersecurity-News](https://github.com/bharath-785/Cybersecurity-News)
 - [Master Project](https://github.com/bharath-785/Master--Projects-)
